@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | NVIDIA Gaming Tech (Unofficial)</title>
+  <meta name="description" content="Contact page for this unofficial student project, plus NVIDIA's public headquarters details.">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html"><img src="images/logo.svg" alt="Gaming technology logo" width="40" height="40"><span>NVIDIA Gaming Tech (Unofficial)</span></a>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="page-title"><div class="container"><h1>Contact</h1></div></section>
+    <section class="section">
+      <div class="container two-col">
+        <form id="contact-form" novalidate>
+          <h2>Send a message (demo form)</h2>
+          <div class="form-row"><label for="name">Name</label><input type="text" id="name" name="name" autocomplete="name" required></div>
+          <div class="form-row"><label for="email">Email</label><input type="email" id="email" name="email" autocomplete="email" required></div>
+          <div class="form-row"><label for="subject">Subject</label><input type="text" id="subject" name="subject" required></div>
+          <div class="form-row"><label for="message">Message</label><textarea id="message" name="message" rows="5" required></textarea></div>
+          <button class="btn" type="submit">Send message</button>
+          <p id="form-status" role="status" aria-live="polite"></p>
+        </form>
+        <div>
+          <h2>NVIDIA headquarters</h2>
+          <address>
+            NVIDIA Corporation<br>
+            2788 San Tomas Expressway<br>
+            Santa Clara, CA 95051, USA
+          </address>
+          <p>Phone: <a href="tel:+14084862000">+1 408 486 2000</a></p>
+          <p>Website: <a href="https://www.nvidia.com/">nvidia.com</a></p>
+          <p>This form is a demo only and does not send messages to NVIDIA.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p>Unofficial student project about NVIDIA gaming technology. Not affiliated with or endorsed by NVIDIA Corporation. NVIDIA, GeForce, RTX and DLSS are trademarks of NVIDIA Corporation.</p>
+      <p><a href="https://www.nvidia.com/">Official NVIDIA website</a> | <a href="contact.html">Contact</a></p>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
