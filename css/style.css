@@ -67,3 +67,9 @@ input, textarea { width: 100%; padding: 0.7rem; border: 1px solid #5A5A5A; borde
 .todo-list .done span { text-decoration: line-through; color: #3F5A42; }
 .todo-del { background: none; border: 0; color: #A31515; font-weight: bold; cursor: pointer; }
 #todo-count { margin: 0.8rem 0 0; font-weight: bold; }
+
+/* Card galleries: three images per card, border and shadow on hover */
+.card-gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.5rem; padding: 0.75rem 0.75rem 0; }
+.card-gallery img { width: 100%; border: 3px solid transparent; border-radius: 0.4rem; transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s; }
+.card-gallery img:hover { border-color: #1F6B2B; box-shadow: 0 6px 14px rgba(16, 32, 26, 0.45); transform: scale(1.05); }
+@media (prefers-reduced-motion: reduce) { .card-gallery img { transition: none; } .card-gallery img:hover { transform: none; } }
